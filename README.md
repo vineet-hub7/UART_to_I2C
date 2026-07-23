@@ -2,7 +2,7 @@
 
 **Difficulty:** Intermediate
 
-**Uses MCU:** Yes (RP2040)
+**Uses MCU:** Yes
 
 **External Hardware:** None for the self-test (an external I²C **slave / sensor** for real use)
 
