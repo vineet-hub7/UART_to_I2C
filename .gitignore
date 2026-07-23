@@ -1,7 +1,0 @@
-# Go Configure build output — generated, never committed
-ffpga/build/
-
-# OS / editor cruft
-.DS_Store
-Thumbs.db
-*.swp
